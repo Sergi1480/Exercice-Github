@@ -16,7 +16,7 @@ Pour installer et lancer le projet, vous devez disposer de :
 ### 1. Cloner le dépôt
 
 ```bash
-git clone URL_DU_DEPOT_GITHUB
+git clone https://github.com/Sergi1480/Exercice-Github
 cd vitebon
 ```
 
