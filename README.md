@@ -16,8 +16,8 @@ Pour installer et lancer le projet, vous devez disposer de :
 ### 1. Cloner le dépôt
 
 ```bash
-git clone https://github.com/Sergi1480/Exercice-Github
-cd vitebon
+git clone https://github.com/Sergi1480/Exercice-Github.git
+cd Exercice-Github
 ```
 
 ### 2. Configuration de l'environnement
